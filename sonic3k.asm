@@ -70267,10 +70267,8 @@ ArtNem_ContinueIcons:
 ArtNem_ContinueDigits:
 		binclude "General/Continue/Nemesis Art/Digits.nem"
 		even
-; ---------------------------------------------------------------------------
 
-S3Credits:
-		rts
+		include	"Code/Screens/Credits (Sonic 3).asm"
 ; ---------------------------------------------------------------------------
 
 Obj_5D86A:
