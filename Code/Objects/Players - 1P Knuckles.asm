@@ -330,7 +330,7 @@ Knux_Stand_Path:
 		bsr.w	Player_SlopeRepel
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_1684A
-		bsr.w	sub_F846
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -1430,7 +1430,7 @@ locK_170CC:
 		bsr.w	Player_SlopeRepel
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_17116
-		bsr.w	sub_F846
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)

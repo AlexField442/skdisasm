@@ -1,4 +1,3 @@
-
 ; ---------------------------------------------------------------------------
 
 Obj_Tails2P:
@@ -2099,11 +2098,7 @@ locK_14760:
 	endif
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_147B6
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -2343,11 +2338,7 @@ locK_14956:
 	endif
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_149A0
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -3434,11 +3425,7 @@ locK_15242:
 	endif
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_1527A
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -3585,11 +3572,7 @@ locK_15388:
 	endif
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_153C0
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)

@@ -916,11 +916,7 @@ Sonic_MdNormal:
 		bsr.w	Player_SlopeRepel
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_10F82
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -1015,11 +1011,7 @@ locK_10FEA:
 		bsr.w	Player_SlopeRepel
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_11034
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -2445,11 +2437,7 @@ locK_11C24:
 	endif
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_11C5C
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)
@@ -2590,11 +2578,7 @@ locK_11D6C:
 	endif
 		tst.b	(Background_collision_flag).w
 		beq.s	locretK_11DA4
-	if Sonic3_Alone
-		bsr.w	sub_10BA2
-	else
-		bsr.w	sub_F846
-	endif
+		bsr.w	Sonic_CheckFloorBG
 		tst.w	d1
 		bmi.w	Kill_Character
 		movem.l	a4-a6,-(sp)

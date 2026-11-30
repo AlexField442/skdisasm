@@ -2680,6 +2680,10 @@ locK_9EB2:
 ; Lastly check all neighbors of the queue for red spheres
 ; that can be turning into rings, and do so.
 ;
+; Sonic 3 & Knuckles adds in two 'andi.w #$3FF,d2' to resolve
+; an oversight that allowed this routine to read garbage data
+; and lag the game, such as in Special Stage 8 in Sonic 3.
+;
 ; Play the sfx_RingLoss sfx and return 1.
 Sphere_To_Rings:
 	if Sonic3_Alone
