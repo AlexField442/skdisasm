@@ -1,5 +1,10 @@
 ; ---------------------------------------------------------------------------
 
+Sega_Screen:
+		move.b	#GameMode_TitleScreen,(Game_mode).w	; set to title screen
+		rts
+; ---------------------------------------------------------------------------
+
 Title_Screen:
 		moveq	#signextendB(cmd_FadeOut),d0
 		bsr.w	Play_Music			; Fade music if any is playing
