@@ -8,11 +8,7 @@ Obj_Song_Fade_ToLevelMusic:
 ; loc3_54048:
 locK_85B1E:
 		subq.w	#1,$2E(a0)
-	if Sonic3_Alone
-		bpl.w	locret_529CE
-	else
-		bpl.w	locret_8405E
-	endif
+		bpl.w	locretK_8405E
 		bsr.w	Restore_LevelMusic
 		jmp	(Delete_Current_Sprite).l
 ; ---------------------------------------------------------------------------
@@ -29,11 +25,7 @@ Obj_Song_Fade_Transition:
 ; loc3_5406E:
 locK_85B44:
 		subq.w	#1,$2E(a0)
-	if Sonic3_Alone
-		bpl.w	locret_529CE
-	else
-		bpl.w	locret_8405E
-	endif
+		bpl.w	locretK_8405E
 		move.b	subtype(a0),d0
 	if ~~Sonic3_Alone
 		move.b	d0,(Current_music+1).w
