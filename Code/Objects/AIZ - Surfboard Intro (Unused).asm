@@ -3,7 +3,7 @@
 Obj_AIZSurfboardIntro:
 		move.l	#Map_SurfboardIntro,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_Player_1,0,0),art_tile(a0)
 		move.b	#-1,(Player_prev_frame).w
@@ -258,7 +258,7 @@ DPLC_SurfboardIntro:
 Obj_SurfboardWaves:
 		move.l	#Map_AIZIntroWaves,mappings(a0)
 		move.w	#$100,priority(a0)
-		move.b	#0,width_pixels(a0)
+		move.b	#0,width_pixels(a0)	; ???
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_AIZIntroSprites,0,0),art_tile(a0)
 		move.l	#Obj_SurfboardWaves_Main,(a0)
@@ -312,7 +312,7 @@ SurfboardSplash_Init:
 
 SurfboardSplash2_Init:
 		move.l	#Map_SurfboardSplash,mappings(a1)
-		move.b	#$1C,width_pixels(a1)
+		move.b	#56/2,width_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$529,art_tile(a1)
 		move.w	#1,anim(a1)	; and prev_anim
@@ -459,7 +459,7 @@ Map_SurfboardSplash:
 Obj_Surfboard:
 		move.l	#Map_Surfboard,mappings(a0)
 		move.w	#$80,priority(a0)
-		move.b	#$20,width_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#make_art_tile(ArtTile_Surfboard,0,0),art_tile(a0)
 		move.l	#Obj_Surfboard_Main,(a0)

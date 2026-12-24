@@ -478,7 +478,7 @@ offK_74D5C:
 locK_74D62:
 		lea	ObjDat3_7510A(pc),a1
 		jsr	(SetUp_ObjAttributes).l
-		move.b	#$10,y_radius(a0)
+		move.b	#32/2,y_radius(a0)
 		move.l	#locK_74D90,$34(a0)
 		rts
 ; ---------------------------------------------------------------------------

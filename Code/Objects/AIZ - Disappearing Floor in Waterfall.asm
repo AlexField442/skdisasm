@@ -38,8 +38,8 @@ locK_2A26C:
 		move.l	#Map_AIZDisappearingFloor,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,2,0),art_tile(a0)	; immediately gets overwritten?
 		move.w	#make_art_tile($001,2,0),art_tile(a0)
-		move.b	#$20,width_pixels(a0)
-		move.b	#$18,height_pixels(a0)
+		move.b	#64/2,width_pixels(a0)
+		move.b	#48/2,height_pixels(a0)
 		move.b	#4,render_flags(a0)
 		move.w	#$280,priority(a0)
 		move.w	(Level_frame_counter).w,d0
@@ -84,8 +84,8 @@ locK_2A300:
 		move.w	y_pos(a0),y_pos(a1)
 		move.l	#Map_AIZDisappearingFloor2,mappings(a1)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,3,0),art_tile(a1)
-		move.b	#$28,width_pixels(a1)
-		move.b	#$20,height_pixels(a1)
+		move.b	#80/2,width_pixels(a1)
+		move.b	#64/2,height_pixels(a1)
 		move.b	#4,render_flags(a1)
 		move.w	#$200,priority(a1)
 		move.w	a0,$3C(a1)

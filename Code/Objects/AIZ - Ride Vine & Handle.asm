@@ -51,8 +51,8 @@ locK_21CFE:
 ; sub3_20140:
 subK_21D00:
 		move.b	#4,render_flags(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 	if Sonic3_Alone
 		move.l	#Map_AIZRideVine,mappings(a1)
@@ -91,8 +91,8 @@ locK_21D4C:
 		move.w	#$200,y_vel(a0)
 		move.l	#Map_AnimatedStillSprites,mappings(a0)
 		move.w	#make_art_tile(ArtTile_AIZMisc2,3,0),art_tile(a0)
-		move.b	#8,width_pixels(a0)
-		move.b	#$C,height_pixels(a0)
+		move.b	#16/2,width_pixels(a0)
+		move.b	#24/2,height_pixels(a0)
 		move.b	#0,mapping_frame(a0)
 		move.w	#1,anim(a0)
 		movea.w	$40(a0),a1
@@ -727,8 +727,8 @@ locK_22418:
 ; sub3_20804:
 subK_2241A:
 		move.b	#4,render_flags(a1)
-		move.b	#8,width_pixels(a1)
-		move.b	#8,height_pixels(a1)
+		move.b	#16/2,width_pixels(a1)
+		move.b	#16/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 	if Sonic3_Alone
 		move.l	#Map_AIZRideVine,mappings(a1)

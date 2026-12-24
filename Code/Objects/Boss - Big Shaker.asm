@@ -102,7 +102,7 @@ locK_69FAA:
 		lea	ObjDat_HCZMiniboss_Loop(pc),a1
 		jsr	(SetUp_ObjAttributes).l
 		move.b	#6,collision_property(a0)
-		move.b	#$28,y_radius(a0)
+		move.b	#80/2,y_radius(a0)
 		bset	#3,$38(a0)
 		move.w	#$100,y_vel(a0)
 		move.w	#$DF,$2E(a0)
@@ -1412,46 +1412,46 @@ ObjDat_HCZMiniboss_Loop:
 		dc.l Map_HCZMiniboss
 		dc.w make_art_tile(ArtTile_HCZMiniboss,1,1)
 		dc.w   $280
-		dc.b  $20, $20,   0,  $F
+		dc.b  64/2, 64/2,   0,  $F
 ObjDat_HCZMiniboss_Rockets:
 		dc.l Map_HCZMiniboss
 		dc.w make_art_tile(ArtTile_HCZMiniboss,1,1)
 		dc.w   $200
-		dc.b  $10, $10,   1, $8B
+		dc.b  32/2, 32/2,   1, $8B
 ; word3_48B4C:
 wordK_6AD08:
 		dc.w make_art_tile(ArtTile_HCZMiniboss,0,1)
 		dc.w   $280
-		dc.b  $10, $10, $15,   0
+		dc.b  32/2, 32/2, $15,   0
 ObjDat2_HCZMiniboss_Engine:
 		dc.w make_art_tile(ArtTile_HCZMiniboss,0,1)
 		dc.w   $280
-		dc.b  $10, $10, $15, $92
+		dc.b  32/2, 32/2, $15, $92
 ObjDat3_6AD18:
 		dc.l Map_HCZMiniboss
 		dc.w make_art_tile(ArtTile_HCZMiniboss,1,1)
 		dc.w   $280
-		dc.b  $10, $28, $16,   0
+		dc.b  32/2, 80/2, $16,   0
 ObjDat3_6AD24:
 		dc.l Map_Bubbler
 		dc.w make_art_tile(ArtTile_Bubbles,1,1)
 		dc.w   $280
-		dc.b  $10, $10,   0,   0
+		dc.b  32/2, 32/2,   0,   0
 ObjSlot_6AD30:
 		dc.w 3-1
 		dc.w make_art_tile(ArtTile_HCZMinibossSplash,0,1)
 		dc.w    $10,     0
 		dc.l Map_HCZMinibossSplash
 		dc.w    $80
-		dc.b  $10, $10,   0,   0
+		dc.b  32/2, 32/2,   0,   0
 ; word3_48B86:
 wordK_6AD42:
 		dc.w   $280
-		dc.b   $C,  $C,   0,   0
+		dc.b   24/2,  24/2,   0,   0
 ; word3_48B8C:
 wordK_6AD48:
 		dc.w   $280
-		dc.b  $14, $24,   0,   0
+		dc.b  40/2, 72/2,   0,   0
 
 Child1_HCZMiniboss_RocketsEngine:
 		dc.w 5-1

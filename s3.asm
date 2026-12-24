@@ -1585,7 +1585,7 @@ Load_Icon_Art:
 		mulu.w	#$8C0,d1
 		addi.l	#RAM_start,d1
 		move.w	#tiles_to_bytes(ArtTile_Save_Misc+$31B),d2
-		move.w	#$460,d3
+		move.w	#$8C0/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.w	(sp)+,d0
 		movea.l	(sp)+,a1
@@ -4437,7 +4437,7 @@ AirCountdown_Load_Art:
 		move.w	#tiles_to_bytes(ArtTile_DashDust_P2),d2
 
 loc_171F2:
-		move.w	#$60,d3
+		move.w	#$C0/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 locret_171FC:
@@ -15334,7 +15334,7 @@ AnimateTiles_AIZ2:
 		clr.l	(a3)
 		move.l	#ArtUnc_AniAIZ2_FirstTree,d1
 		move.w	#tiles_to_bytes($0CA),d2
-		move.w	#$230,d3
+		move.w	#$460/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; ---------------------------------------------------------------------------
 
@@ -15389,7 +15389,7 @@ loc_26C00:
 		dbf	d1,loc_26C00
 		move.l	#Chunk_table+$7C00,d1
 		move.w	#tiles_to_bytes($2DC),d2
-		move.w	#$180,d3
+		move.w	#$300/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		tst.w	2(a3)
 		bmi.s	loc_26C48
@@ -15428,7 +15428,7 @@ loc_26C6E:
 		dbf	d1,loc_26C6E
 		move.l	#Chunk_table+$7C00,d1
 		move.w	#tiles_to_bytes($2F4),d2
-		move.w	#$180,d3
+		move.w	#$300/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		tst.w	2(a3)
 		beq.s	loc_26CB4
@@ -15454,11 +15454,11 @@ loc_26CB8:
 AniHCZ_FixUpperBG:
 		move.l	#ArtUnc_FixHCZ1_UpperBG1,d1
 		move.w	#tiles_to_bytes($2DC),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.l	#ArtUnc_FixHCZ1_UpperBG2,d1
 		move.w	#tiles_to_bytes($2E8),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; End of function AniHCZ_FixUpperBG
 
@@ -15473,11 +15473,11 @@ AniHCZ_FixUpperBG:
 AniHCZ_FixLowerBG:
 		move.l	#ArtUnc_FixHCZ1_LowerBG1,d1
 		move.w	#tiles_to_bytes($2F4),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.l	#ArtUnc_FixHCZ1_LowerBG2,d1
 		move.w	#tiles_to_bytes($300),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; End of function AniHCZ_FixLowerBG
 
@@ -15501,11 +15501,11 @@ loc_26D2C:
 		bsr.s	AniHCZ_FixLowerBG
 		move.l	#ArtUnc_AniHCZ1_WaterlineBelow,d1
 		move.w	#tiles_to_bytes($2DC),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.l	#ArtUnc_AniHCZ1_WaterlineBelow2,d1
 		move.w	#tiles_to_bytes($2E8),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; ---------------------------------------------------------------------------
 
@@ -15521,11 +15521,11 @@ loc_26D66:
 		bsr.w	AniHCZ_FixUpperBG
 		move.l	#ArtUnc_AniHCZ1_WaterlineAbove,d1
 		move.w	#tiles_to_bytes($2F4),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.l	#ArtUnc_AniHCZ1_WaterlineAbove2,d1
 		move.w	#tiles_to_bytes($300),d2
-		move.w	#$C0,d3
+		move.w	#$180/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; End of function sub_26D0E
 
@@ -15860,7 +15860,7 @@ loc_2706C:
 		add.w	d1,d1
 		addi.l	#ArtUnc_AniICZ__2,d1
 		move.w	#tiles_to_bytes($122),d2
-		move.w	#$80,d3
+		move.w	#$100/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		moveq	#0,d1
 		move.w	(Camera_Y_pos_BG_copy).w,d1
@@ -15875,7 +15875,7 @@ loc_2706C:
 		add.w	d1,d1
 		addi.l	#ArtUnc_AniICZ__3,d1
 		move.w	#tiles_to_bytes($12A),d2
-		move.w	#$40,d3
+		move.w	#$80/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		moveq	#0,d1
 		move.w	(Camera_Y_pos_BG_copy).w,d1
@@ -15888,7 +15888,7 @@ loc_2706C:
 		add.w	d1,d1
 		addi.l	#ArtUnc_AniICZ__4,d1
 		move.w	#tiles_to_bytes($12E),d2
-		move.w	#$20,d3
+		move.w	#$40/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		moveq	#0,d1
 		move.w	(Camera_Y_pos_BG_copy).w,d1
@@ -15901,7 +15901,7 @@ loc_2706C:
 		add.w	d1,d1
 		addi.l	#ArtUnc_AniICZ__5,d1
 		move.w	#tiles_to_bytes($130),d2
-		move.w	#$10,d3
+		move.w	#$20/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_27132:
@@ -15925,7 +15925,7 @@ AnimateTiles_LBZ1:
 		move.l	#ArtUnc_AniLBZ__0,d1
 		add.l	d0,d1
 		move.w	#tiles_to_bytes($160),d2
-		move.w	#$100,d3
+		move.w	#$200/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_2716E:
@@ -15977,7 +15977,7 @@ loc_271DE:
 		lea	(ArtUnc_AniLBZ1_2).l,a0
 		add.l	a0,d1
 		move.w	d4,d2
-		move.w	#$10,d3
+		move.w	#$20/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_271F6:
@@ -16022,7 +16022,7 @@ AnimateTiles_LBZ2:
 		move.l	#ArtUnc_AniLBZ__0,d1
 		add.l	d0,d1
 		move.w	#tiles_to_bytes($160),d2
-		move.w	#$100,d3
+		move.w	#$200/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_27264:
@@ -16037,7 +16037,7 @@ loc_27264:
 		lsl.w	#6,d1
 		addi.l	#ArtUnc_AniLBZ2_2,d1
 		move.w	#tiles_to_bytes($2E3),d2
-		move.w	#$20,d3
+		move.w	#$40/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 loc_27294:
@@ -16085,7 +16085,7 @@ loc_272D4:
 		dbf	d1,loc_272D4
 		move.l	#Chunk_table+$7E00,d1
 		move.w	#tiles_to_bytes($2C3),d2
-		move.w	#$100,d3
+		move.w	#$200/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		tst.w	2(a3)
 		beq.s	locret_2731C
@@ -16121,7 +16121,7 @@ loc_2733A:
 		dbf	d1,loc_2733A
 		move.l	#Chunk_table+$7E00,d1
 		move.w	#tiles_to_bytes($2D3),d2
-		move.w	#$100,d3
+		move.w	#$200/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		tst.w	2(a3)
 		bmi.s	locret_27380
@@ -16148,7 +16148,7 @@ loc_27384:
 sub_2738C:
 		move.l	#ArtUnc_AniLBZ2_LowerBG,d1
 		move.w	#tiles_to_bytes($2C3),d2
-		move.w	#$100,d3
+		move.w	#$200/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; End of function sub_2738C
 
@@ -16159,7 +16159,7 @@ sub_2738C:
 sub_273A0:
 		move.l	#ArtUnc_AniLBZ2_UpperBG,d1
 		move.w	#tiles_to_bytes($2D3),d2
-		move.w	#$100,d3
+		move.w	#$200/2,d3
 		jmp	(Add_To_DMA_Queue).l
 ; End of function sub_273A0
 
@@ -16401,7 +16401,7 @@ AnimateTiles_Gumball:
 		add.w	d1,d1
 		addi.l	#ArtUnc_AniGumball,d1
 		move.w	#tiles_to_bytes($054),d2
-		move.w	#$40,d3
+		move.w	#$80/2,d3
 		jsr	(Add_To_DMA_Queue).l
 
 locret_275EA:

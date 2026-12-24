@@ -875,69 +875,69 @@ ObjDat_LBZFinalBoss2:
 		dc.l Map_RobotnikShip
 		dc.w make_art_tile(ArtTile_RobotnikShip,0,0)
 		dc.w   $280
-		dc.b  $1C, $20,   5,   0
+		dc.b  56/2, 64/2,   5,   0
 ObjDat3_750C2:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,0)
 		dc.w $200
-		dc.b  $28, $28,   0,   0
+		dc.b  80/2, 80/2,   0,   0
 ObjDat3_750CE:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,0)
 		dc.w   $180
-		dc.b  $20, $10,   2,   0
+		dc.b  64/2, 32/2,   2,   0
 wordK_750DA:
 		dc.w    $80
-		dc.b  $14, $14,   4,   0
+		dc.b  40/2, 40/2,   4,   0
 wordK_750E0:
 		dc.w   $180
-		dc.b    8,   8,   3,   0
+		dc.b    16/2,   16/2,   3,   0
 ObjDat3_750E6:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,0)
 		dc.w   $300
-		dc.b  $14,  $C,   1,   0
+		dc.b  40/2,  24/2,   1,   0
 ObjDat3_750F2:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,0,0)
 		dc.w   $300
-		dc.b   $C,  $C,  $C,   0
+		dc.b   24/2,  24/2,  $C,   0
 ObjDat3_750FE:
 		dc.l Map_LBZFinalBoss2
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,1,1)
 		dc.w   $100
-		dc.b  $10, $14,  $D,   0
+		dc.b  32/2, 40/2,  $D,   0
 	if Sonic3_Alone
 ObjDat3_51F6C:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,2,0)
 		dc.w   $300
-		dc.b   $C,  $C,   7,   0
+		dc.b   24/2,  24/2,   7,   0
 ObjDat3_51F78:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,1,0)
 		dc.w   $380
-		dc.b  $18, $18,   0,   0
+		dc.b  48/2, 48/2,   0,   0
 ObjDat3_51F84:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,1,0)
 		dc.w   $300
-		dc.b    4,   4,   3,   0
+		dc.b    8/2,   8/2,   3,   0
 ObjDat3_51F90:
 		dc.l Map_LBZDeathEggSmall
 		dc.w make_art_tile(ArtTile_LBZ2DeathEggSmall,1,0)
 		dc.w   $300
-		dc.b    4,   4,   4,   0
+		dc.b    8/2,   8/2,   4,   0
 ObjDat_LBZ2UnusedRobotnik:
 		dc.l Map_ScaledArt
 		dc.w make_art_tile(ArtTile_LBZFinalBoss2,0,0)
 		dc.w   $300
-		dc.b  $20, $20,   0,   0
+		dc.b  64/2, 64/2,   0,   0
 ObjDat3_51FA8:
 		dc.l Map_SonicTailsEndPoses
 		dc.w make_art_tile(ArtTile_Ending_S3EndPose,0,1)
 		dc.w   $300
-		dc.b  $40, $40,   0,   0
+		dc.b  128/2, 128/2,   0,   0
 ChildObjDat_75122:
 		dc.w 4-1
 		dc.l loc3_511E8
@@ -1010,12 +1010,12 @@ ObjDat3_7510A:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
 		dc.w   $300
-		dc.b   $C, $10, $16,   0
+		dc.b   24/2, 32/2, $16,   0
 ObjDat3_75116:
 		dc.l Map_LBZFinalBoss1
 		dc.w make_art_tile(ArtTile_LBZFinalBoss1,1,1)
 		dc.w   $200
-		dc.b  $10,   4, $15,   0
+		dc.b  32/2,   8/2, $15,   0
 ChildObjDat_75122:
 		dc.w 4-1
 		dc.l locK_749D0

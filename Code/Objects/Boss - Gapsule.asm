@@ -1274,40 +1274,40 @@ ObjDat_FBZMiniboss:
 		dc.l Map_FBZMiniboss
 		dc.w make_art_tile(ArtTile_FBZMiniboss,1,1)
 		dc.w   $200
-		dc.b  $20, $20,   0,   0
+		dc.b  64/2, 64/2,   0,   0
 wordK_6FA40:
 		dc.w   $100
-		dc.b    8,   8,   1,   0
+		dc.b    16/2,   16/2,   1,   0
 wordK_6FA46:
 		dc.w   $300
-		dc.b  $18, $10,   5,   0
+		dc.b  48/2, 32/2,   5,   0
 wordK_6FA4C:
 		dc.w   $280
-		dc.b    8,   8,   6,   0
+		dc.b    16/2,   16/2,   6,   0
 wordK_6FA52:
 		dc.w   $200
-		dc.b  $18, $18,   7,   0
+		dc.b  48/2, 48/2,   7,   0
 wordK_6FA58:
 		dc.w   $100
-		dc.b  $10,   8,   8,   0
+		dc.b  32/2,   16/2,   8,   0
 wordK_6FA5E:
 		dc.w   $180
-		dc.b  $10,   8, $11,   0
+		dc.b  32/2,   16/2, $11,   0
 wordK_6FA64:	; used in S3, unused in S&K
 		dc.w   $280
-		dc.b  $10,   8,   4,   0
+		dc.b  32/2,   16/2,   4,   0
 ObjDat3_6FA6A:	; unused
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_EggCapsule,0,1)
 		dc.w   $100
-		dc.b    8,   8,   0,   0
+		dc.b    16/2,   16/2,   0,   0
 
 	if Sonic3_Alone
 ObjDat3_4D4AA:
 		dc.l Map_EggCapsule
 		dc.w make_art_tile(ArtTile_EggCapsule-$46,0,1)
 		dc.w   $200
-		dc.b  $20, $20,   1,   0
+		dc.b  64/2, 64/2,   1,   0
 	endif
 
 ChildObjDat_6FA76:

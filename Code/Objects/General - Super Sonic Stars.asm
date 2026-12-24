@@ -3,7 +3,7 @@
 Obj_SuperSonicKnux_Stars:
 		move.l	#ArtUnc_SuperSonic_Stars,d1
 		move.w	#tiles_to_bytes(ArtTile_Shield),d2
-		move.w	#$1A0,d3
+		move.w	#$340/2,d3
 		jsr	(Add_To_DMA_Queue).l
 		move.l	#Map_SuperSonic_Stars,mappings(a0)
 		move.b	#4,render_flags(a0)

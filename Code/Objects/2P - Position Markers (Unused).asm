@@ -3,8 +3,8 @@
 		move.l	#Map_2PPosition,mappings(a0)
 		move.w	#make_art_tile(ArtTile_2PPosIcon,0,1),art_tile(a0)
 		move.w	#0,priority(a0)
-		move.b	#4,width_pixels(a0)
-		move.b	#4,height_pixels(a0)
+		move.b	#8/2,width_pixels(a0)
+		move.b	#8/2,height_pixels(a0)
 		tst.b	subtype(a0)
 		beq.s	locK_38044
 		tst.b	(Not_ghost_flag).w

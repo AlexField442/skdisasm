@@ -125,8 +125,8 @@ loc3_234EE:
 
 sub3_23500:
 		move.b	#4,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_SphereTest,mappings(a1)
 		move.w	#make_art_tile(ArtTile_SphereTest,1,0),art_tile(a1)
@@ -248,8 +248,8 @@ loc3_2365A:
 
 sub3_2366C:
 		move.b	#4,render_flags(a1)
-		move.b	#$10,width_pixels(a1)
-		move.b	#$10,height_pixels(a1)
+		move.b	#32/2,width_pixels(a1)
+		move.b	#32/2,height_pixels(a1)
 		move.w	#$200,priority(a1)
 		move.l	#Map_SphereTest,mappings(a1)
 		move.w	#make_art_tile(ArtTile_SphereTest,1,0),art_tile(a1)

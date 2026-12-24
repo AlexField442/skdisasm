@@ -214,8 +214,8 @@ locK_54CEE:
 
 
 subK_54CF4:
-		lea	(Dynamic_object_RAM+object_size).w,a1
-		moveq	#((Breathing_bubbles)-(Dynamic_object_RAM+object_size))/object_size-1,d2
+		lea	(Dynamic_object_RAM).w,a1
+		moveq	#(Dynamic_object_RAM_end-Dynamic_object_RAM)/object_size-1,d2
 
 locK_54CFA:
 		move.l	(a1),d3
